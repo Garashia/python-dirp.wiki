@@ -1,6 +1,6 @@
 # python-dirp Wiki
 
-`py-dirp` の関数リファレンスと使い方を整理したトップページです。
+`import dirp` で使えるAPIだけをまとめたトップページです。
 
 ## Quick Start
 
@@ -17,13 +17,3 @@ dirp.build("./sandbox", "app{src,bin}")
 
 - [API-dirp](API-dirp)
 - [API-DirpError](API-DirpError)
-
-### CLI / Tooling
-
-- [CLI-Ver.py](CLI-Ver-py)
-- [CLI-Git.py](CLI-Git-py)
-
-### Guides
-
-- [Examples-Basic](Examples-Basic)
-- [Troubleshooting](Troubleshooting)
