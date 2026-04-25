@@ -1,47 +1,29 @@
 # python-dirp Wiki
 
-このWikiは `py-dirp` の運用メモをまとめる場所です。
+`py-dirp` の関数リファレンスと使い方を整理したトップページです。
 
-## 概要
+## Quick Start
 
-- パッケージ名: `py-dirp`
-- import 名: `dirp`
-- Go 共有ライブラリを Python からラップして利用
-- 対応プラットフォーム: Windows / Linux / macOS
+```python
+import dirp
 
-## 公開フロー（現行）
-
-`Publish PyPI` ワークフローで以下を実行します。
-
-1. 各OSで wheel をビルド
-2. wheel のスモークテスト
-3. sdist をビルド
-4. TestPyPI / PyPI へ公開
-
-## バージョン更新
-
-`Ver.py` を使って `pyproject.toml` のバージョンを更新します。
-
-例:
-
-```bash
-python Ver.py --bump patch
-python Ver.py --set 0.2.0
+nodes = dirp.parse("app{src,bin}")
+dirp.build("./sandbox", "app{src,bin}")
 ```
 
-## Git 操作補助
+## 目次
 
-`Git.py` を使うと add/commit/push をまとめて実行できます。
+### API
 
-例:
+- [API-dirp](API/dirp)
+- [API-DirpError](API/DirpError)
 
-```bash
-python Git.py status
-python Git.py sync --message "chore: update workflow" --push --branch main
-```
+### CLI / Tooling
 
-## よくある詰まりどころ
+- [CLI-Ver.py](CLI/Ver.py)
+- [CLI-Git.py](CLI/Git.py)
 
-- wheel install で shell ごとの glob 展開差分に注意
-- Linux wheel のタグ（manylinux）と auditwheel の整合に注意
-- 配布前に `dist` をクリーンにして古い成果物混入を防ぐ
+### Guides
+
+- [Examples-Basic](Examples/Basic)
+- [Troubleshooting](Guides/Troubleshooting)
