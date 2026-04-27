@@ -18,3 +18,10 @@ dirp.build("./sandbox", "app{src,bin}")
 - [API-dirp](API-dirp)
 - [API-DirpError](API-DirpError)
 - [Error-Reference](Error-Reference)
+
+### OS Notes
+
+- [OS-Common](os/common)
+- [OS-Windows](os/windows)
+- [OS-Linux](os/linux)
+- [OS-macOS](os/macos)
